@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thejus — CAD Designer | Editorial Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">THEJUS</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section — Front Page Headline -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-bg-shaft hero-bg-shaft--1">
+          <svg viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="60" cy="30" rx="25" ry="8" stroke="currentColor" stroke-width="1.5"/>
+            <ellipse cx="60" cy="170" rx="25" ry="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="35" y1="30" x2="35" y2="170" stroke="currentColor" stroke-width="1"/>
+            <line x1="85" y1="30" x2="85" y2="170" stroke="currentColor" stroke-width="1"/>
+            <line x1="60" y1="0" x2="60" y2="200" stroke="currentColor" stroke-width="0.5" stroke-dasharray="4 6"/>
+          </svg>
+        </div>
+        <div class="hero-bg-shaft hero-bg-shaft--2">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="38" stroke="currentColor" stroke-width="1"/>
+            <circle cx="50" cy="50" r="12" stroke="currentColor" stroke-width="1"/>
+            <line x1="50" y1="12" x2="50" y2="88" stroke="currentColor" stroke-width="0.8"/>
+            <line x1="12" y1="50" x2="88" y2="50" stroke="currentColor" stroke-width="0.8"/>
+            <line x1="22" y1="22" x2="78" y2="78" stroke="currentColor" stroke-width="0.6"/>
+            <line x1="78" y1="22" x2="22" y2="78" stroke="currentColor" stroke-width="0.6"/>
+          </svg>
+        </div>
+        <div class="hero-bg-draft">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 80 L400 80 M0 160 L400 160 M0 240 L400 240 M0 320 L400 320" stroke="currentColor" stroke-width="0.5"/>
+            <path d="M80 0 L80 400 M160 0 L160 400 M240 0 L240 400 M320 0 L320 400" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-meta">Design Edition • Est. 2026</p>
+        <h1 class="hero-headline">Thejus</h1>
+        <p class="hero-subheadline"> <span class="tool-tag" data-tooltip="Precision-driven modeling → manufacturable design">CAD Designer</span>| <span class="tool-tag" data-tooltip="Parametric & Assembly Design">CATIA</span> | <span class="tool-tag" data-tooltip="Architectural Visualization">SketchUp</span> | <span class="tool-tag" data-tooltip="Concept → Reality">3D Visualization</span></p>
+        <p class="hero-tagline">Designing precision. Visualizing intent. Translating ideas into build-ready models.</p>
+        <div class="hero-deco"></div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll to content">
+        <div class="scroll-arrow"></div>
+      </a>
+    </section>
+
+    <!-- About Me — Editorial Column -->
+    <section class="about section" id="about">
+      <div class="section-header">
+        <span class="section-label">Editorial</span>
+        <h2 class="section-title">About the Designer</h2>
+      </div>
+      <div class="about-content grid-editorial">
+        <article class="editorial-column">
+          <p class="drop-cap">My passion lies at the intersection of precision and creativity — where mechanical and architectural concepts transform into tangible technical designs. With a strong foundation in <strong>CATIA</strong> and <strong>SketchUp</strong>, I specialize in turning abstract ideas into detailed, manufacturing-ready models.</p>
+          <p>Every design I create is driven by three principles: <em>precision in dimensions and tolerances, aesthetics that enhance form and function, and real-world usability </em> ensuring my work serves its intended purpose flawlessly.</p>
+          <p>Whether it's a parametric mechanical component, a spatial interior layout, or a full architectural visualization, I approach each project with the rigor of an engineer and the mindset of a creative designer.</p>
+        </article>
+        <div class="about-photo">
+          <img src="assets/thejus-photo.jpeg" alt="Thejus — CAD Designer">
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Design Work — Top Stories -->
+    <section class="work section" id="work">
+      <div class="section-header">
+        <span class="section-label">Top Stories</span>
+        <h2 class="section-title">Featured Design Work</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-article">
+          <div class="work-image-wrap">
+            <img class="work-image" src="assets/car_cad.png" alt="CAD car design — mechanical component">
+            <span class="work-badge">CATIA</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-headline">Mechanical Component Design</h3>
+            <p class="work-description">Parametric modeling, assembly design, and manufacturing-ready drawings. Precision-engineered components for industrial applications.</p>
+            <ul class="work-tags">
+              <li>Parametric modeling</li>
+              <li>Assembly design</li>
+              <li>Manufacturing drawings</li>
+            </ul>
+          </div>
+        </article>
+        <article class="work-article">
+          <div class="work-image-wrap">
+            <img class="work-image" src="assets/house-sketchup.png" alt="SketchUp 3D house model — architectural visualization">
+            <span class="work-badge">SketchUp</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-headline">Architectural & Interior Design</h3>
+            <p class="work-description">Floor plans, 3D visualization, and realistic spatial layouts. Bringing spaces to life before they're built.</p>
+            <ul class="work-tags">
+              <li>Floor plans</li>
+              <li>3D visualization</li>
+              <li>Spatial layouts</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Software & Tools — Design Desk Column -->
+    <section class="tools section" id="tools">
+      <div class="section-header">
+        <span class="section-label">Design Desk</span>
+        <h2 class="section-title">Software & Tools</h2>
+      </div>
+      <div class="tools-grid">
+        <div class="tool-card">CATIA</div>
+        <div class="tool-card">SketchUp</div>
+        <div class="tool-card">AutoCAD</div>
+        <div class="tool-card">3D Modeling & Drafting</div>
+        <div class="tool-card">Design Visualization</div>
+        <div class="tool-card">Technical Drawings</div>
+      </div>
+    </section>
+
+    <!-- Design Process — Behind the Scenes -->
+    <section class="process section" id="process">
+      <div class="section-header">
+        <span class="section-label">Behind the Scenes</span>
+        <h2 class="section-title">Design Process</h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step">
+          <span class="process-num">01</span>
+          <h4>Concept</h4>
+          <p>Define requirements, gather references, and establish design intent.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-num">02</span>
+          <h4>Sketch</h4>
+          <p>Initial sketches and rough layouts to explore form and structure.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-num">03</span>
+          <h4>Model</h4>
+          <p>Build the digital model with precision and parametric control.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-num">04</span>
+          <h4>Refinement</h4>
+          <p>Iterate on details, tolerances, and aesthetic refinements.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-num">05</span>
+          <h4>Final Output</h4>
+          <p>Deliver drawings, renders, and documentation ready for production.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Learning — Timeline Column -->
+    <section class="experience section" id="experience">
+      <div class="section-header">
+        <span class="section-label">Timeline</span>
+        <h2 class="section-title">Experience & Learning</h2>
+      </div>
+      <div class="experience-content">
+        <article class="exp-item">
+          <span class="exp-date">2024 — Present</span>
+          <h4>CAD & Design Focus</h4>
+          <p>Hands-on modeling and design work — freelance, academic, and self-driven projects. Emphasis on accuracy, clean geometry, and professional output standards.</p>
+        </article>
+        <article class="exp-item">
+          <span class="exp-date">2020 — 2024</span>
+          <h4>Mechanical Engineering Foundation</h4>
+          <p>Bachelor of Engineering with coursework in technical drawing, manufacturing processes, and design principles. Practical exposure to CAD tools and engineering workflows.</p>
+        </article>
+        <article class="exp-item">
+          <span class="exp-date">Ongoing</span>
+          <h4>Continuous Learning</h4>
+          <p>Advancing skills in CATIA, SketchUp, and 3D visualization. Exploring architectural rendering and technical documentation best practices.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact — Classifieds Style -->
+    <section class="contact section" id="contact">
+      <div class="section-header">
+        <span class="section-label">Classifieds</span>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+      <div class="contact-content">
+        <p class="contact-cta">Available for CAD & Design Opportunities</p>
+        <div class="contact-links">
+          <a href="mailto:thejusm0702@gmail.com" class="contact-link">
+            <span class="contact-label">Email</span>
+            thejusm0702@gmail.com
+          </a>
+          <a href="assets/Thejus-M-Resume.pdf" class="contact-link contact-btn" download>
+            <span class="contact-label">Portfolio / Resume</span>
+            Download PDF
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Thejus — Design Edition</p>
+      <p class="footer-meta">All designs and visualizations by Thejus M.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
